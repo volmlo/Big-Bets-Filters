@@ -2,7 +2,26 @@
   "_readme": "Общий чёрный список канала крупных ставок ВСЕХ БК (Stake, Roobet, Winna, Shuffle, bc.game). Правь прямо на GitHub (карандаш → Commit changes) — парсеры подхватят сами в течение ~5 минут, ничего перезапускать не нужно. Режет ТОЛЬКО этот общий канал, свои каналы парсеров не трогает. Каждое значение в ДВОЙНЫХ кавычках, через запятую, после последнего запятой нет; ошибка в файле — останется прежний список.",
 
   "_readme_teams": "teamBlacklist — команды и игроки. Ищется целыми словами в названии матча и исходе любого плеча, регистр, ударения и знаки не важны: 'Real Madrid' ловит «Real Madrid» и «real-madrid», 'Inter' НЕ ловит «Internacional». Экспресс режется целиком, если под список попало хоть одно плечо.",
-  "teamBlacklist": [],
+  "teamBlacklist": [
+    "Barcelona",
+    "Real Sociedad",
+    "Liverpool",
+    "Tottenham",
+    "AC Milan",
+    "Como",
+    "Osasuna",
+    "Villarreal",
+    "Roma",
+    "Juventus",
+    "Leipzig",
+    "Dortmund",
+    "Arsenal",
+    "Manchester United",
+    "Manchester Utd",
+    "Man Utd",
+    "Bournemouth",
+    "Coventry"
+  ],
 
   "_readme_tournaments": "tournamentBlacklist — лиги, тоже целыми словами: 'LaLiga' режет LaLiga и LaLiga 2, 'Premier League' — премьер-лиги ВСЕХ стран. Страну ('England Premier League') видят только Stake и Roobet — у Winna, Shuffle и bc.game в названии лиги страны нет, там такая строка не сработает. Поэтому для всех БК сразу пиши лигу без страны.",
   "tournamentBlacklist": []
