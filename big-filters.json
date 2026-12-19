@@ -124,5 +124,7 @@
   ],
 
   "_readme_tournaments": "tournamentBlacklist — лиги, тоже целыми словами: 'LaLiga' режет LaLiga и LaLiga 2, 'Premier League' — премьер-лиги ВСЕХ стран. Страну ('England Premier League') видят только Stake и Roobet — у Winna, Shuffle и bc.game в названии лиги страны нет, там такая строка не сработает. Поэтому для всех БК сразу пиши лигу без страны.",
-  "tournamentBlacklist": []
+  "tournamentBlacklist": [
+    "NBA"
+  ]
 }
